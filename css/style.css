@@ -1,0 +1,25 @@
+body {
+    background-color: #c6c2ee;
+    font-family: 'Open Sans', 'Helvetica Neue' Helvetica, Arial, sans-serif;
+    font-size: 22px;
+}
+td{
+    vertical-align: text-top;
+}
+ul{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+div{
+    color: #233325;
+    padding: 20px;
+    margin: 10px;
+    background-color: #c6c2ee;
+    border: 1px solid #13709e;
+    border-radius: 0px;
+    box-shadow: none;
+}
+
